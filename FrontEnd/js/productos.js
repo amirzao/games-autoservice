@@ -1,5 +1,5 @@
 const contenedorProductos = document.getElementById("contenedor-productos");
-const URL_BASE = "http://localhost:3000";
+const URL_BASE = API_URL;
 const musica = document.getElementById("musicaFondo");
 const btnStop = document.getElementById("musica-img");
 musica.volume = 0.05;

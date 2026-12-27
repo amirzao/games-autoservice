@@ -3,13 +3,13 @@ const divError = document.getElementById("contenedor-error");
 const fillText = document.getElementById("fill-text");
 
 form.addEventListener("submit", event => {
+    event.preventDefault(); // mostrar mensaje error sino envia
     const nombreUser = fillText.value;
 
     if (nombreUser.length > 3) {
         sessionStorage.setItem("nombreUsuario", nombreUser);
-        window.location.href("/productos.html");
+        window.location.href = "productos.html";
     } else {
-        event.preventDefault(); // mostrar mensaje error sino envia
         mostrarError();
         divError.classList.remove("oculto");
     };
