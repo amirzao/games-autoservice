@@ -1,6 +1,6 @@
 const contenedorProductos = document.getElementById("contenedor-productos");
 const form = document.getElementById("formGetById");
-const URL_BASE = "http://localhost:3000";
+const URL_BASE = "";
 
 
 form.addEventListener("submit", async (event) => {

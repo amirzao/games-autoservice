@@ -1,5 +1,5 @@
 const VALID_FORMAT = ".webp";
-const urlBase = "http://localhost:3000";
+const urlBase = "";
 const messageContainer = document.getElementById("message-container");
 
 /**

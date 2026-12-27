@@ -1,6 +1,6 @@
 const messageContainer = document.getElementById("message-container");
 const modifyForm = document.getElementById("formProducto");
-const urlBase = "http://localhost:3000";
+const urlBase = "";
 
 modifyForm.addEventListener("submit", function (event) {
     event.preventDefault();
