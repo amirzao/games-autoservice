@@ -37,7 +37,7 @@ async function executeFetch(url) {
 function structureProductCard(product) {
     let messageHTML = `<div class="card-producto">
                         <button class="btn-agregar-prod-carrito boton"  onclick="agregarCarrito(${product.id})">    
-                            <img src="${URL_BASE}/img/${product.imagen}" alt="${product.nombre}" class="card-img">
+                            <img src="img/${product.imagen}" alt="${product.nombre}" class="card-img">
                         </button>
                         <p>${product.nombre}</p>
                         <p>${product.precio}$</p>

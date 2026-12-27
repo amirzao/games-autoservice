@@ -7,7 +7,7 @@ const btnSalir = document.getElementById("boton-salir");
 */
 let mainCart = JSON.parse(sessionStorage.getItem("productosCarrito"));
 const secondCart = [];
-const URL_BASE = "http://localhost:3000";
+const URL_BASE = API_URL;
 
 const printButton = document.getElementById("boton-imprimir");
 

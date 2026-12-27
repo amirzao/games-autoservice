@@ -2,7 +2,7 @@ const contenedorProductos = document.getElementById("contenedor-productos");
 const btnFinalizarCompra = document.getElementById("btn-finalizar-compra");
 let carrito = JSON.parse(sessionStorage.getItem("productosCarrito")); //  Testear si trae los productos del carrito
 const nombre = sessionStorage.getItem("nombreUsuario");
-const URL_BASE = "http://localhost:3000";
+const URL_BASE = API_URL;
 
 
 
@@ -66,7 +66,7 @@ function mostrarCarrito() {
                             </p>
                             <button class="boton boton-eliminar" id="${p.id}">🗑️</button>
                         </div>
-                        <img class="card-img-carrito" src="${URL_BASE}/img/${p.imagen}" alt="${p.nombre}">
+                        <img class="card-img-carrito" src="img/${p.imagen}" alt="${p.nombre}">
                         <p>${p.nombre} — ${p.precio}$</p>
                         <div class="intern-container">
                             <button class="boton boton-restar" id="${p.id}">-</button>
